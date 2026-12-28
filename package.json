@@ -1,0 +1,24 @@
+{
+  "name": "tez-demiryolu-olcum-bim",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Demiryolu geometrik \u00f6l\u00e7\u00fcm verilerinin BIM modelinde g\u00f6rselle\u015ftirilmesi: tez algoritma kodlar\u0131 ve do\u011frulama testleri",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:python": "python3 -m unittest discover -s tests -p 'test_*.py'"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "three": "0.186.1",
+    "chart.js": "4.4.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.28",
+    "@types/three": "^0.186.0",
+    "typescript": "^5.6.3",
+    "vitest": "^3.2.4"
+  }
+}

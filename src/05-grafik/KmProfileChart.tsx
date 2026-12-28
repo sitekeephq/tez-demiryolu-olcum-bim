@@ -1,5 +1,5 @@
 import React from "react";
-import type { LimitBand } from "../../scan/iot/dataView.js";
+import type { LimitBand } from "../03-olcum-eslestirme/dataView.js";
 
 type Chart = import("chart.js").Chart;
 

@@ -1,8 +1,8 @@
 // @ts-nocheck
 import * as THREE from "three";
 import type { IotSensor, LimitBand } from "../types.js";
-import { sleeperMeshLayout } from "./ifcMesh.js";
-import type { IfcMeshMeta } from "./ifcMesh.js";
+import { sleeperMeshLayout } from "../02-hat-ekseni/ifcMesh.js";
+import type { IfcMeshMeta } from "../02-hat-ekseni/ifcMesh.js";
 
 export type HeatmapFilter = "all" | "sleepers" | "rails";
 
